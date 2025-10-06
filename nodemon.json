@@ -1,0 +1,8 @@
+{
+    "watch": [
+        "dist"
+    ],
+    "ext": "ts,js",
+    "ignore": ["src"],
+    "exec": "node dist/server.js"
+}
